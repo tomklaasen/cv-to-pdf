@@ -1,0 +1,96 @@
+body {
+    font-family: Arial, sans-serif;
+    font-size: 11pt;
+    color: #111111;
+    line-height: 1.4;
+    margin: 0;
+    padding: 0;
+}
+
+/* Name — first h1 only */
+h1 {
+    font-size: 22pt;
+    color: #022B58;
+    margin-bottom: 2px;
+    margin-top: 0;
+    border: none;
+}
+
+/* Contact info paragraph immediately after h1 */
+h1 + p {
+    font-size: 8.5pt;
+    color: #444444;
+    margin-top: 0;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #CCCCCC;
+    padding-bottom: 8px;
+}
+
+/* Section headings */
+h2 {
+    font-size: 11.5pt;
+    color: #022B58;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-bottom: 1.5px solid #022B58;
+    margin-top: 30px;
+    margin-bottom: 5px;
+    padding-bottom: 2px;
+}
+
+/* Subsection headings (skill groups, job titles) */
+h3 {
+    font-size: 11pt;
+    color: #111111;
+    margin-top: 20px;
+    margin-bottom: 3px;
+    font-weight: bold;
+}
+
+/* Job dates */
+h3 + p strong {
+    font-size: 9pt;
+    color: #555555;
+    font-weight: normal;
+    font-style: italic;
+}
+
+/* Body paragraphs */
+p {
+    margin-top: 4px;
+    margin-bottom: 8px;
+    text-align: justify;
+}
+
+/* Bullet lists */
+ul {
+    margin-top: 2px;
+    margin-bottom: 4px;
+    padding-left: 16px;
+}
+
+li {
+    margin-bottom: 2px;
+    text-align: justify;
+}
+
+/* Bold labels in bullets */
+li strong {
+    color: #111111;
+}
+
+/* Horizontal rules */
+hr {
+    display: none;
+}
+
+/* Technology overview — last paragraph */
+p:last-child {
+    color: #333333;
+}
+
+/* Page settings */
+@page {
+    size: A4;
+    margin: 15mm 18mm 15mm 18mm;
+}
